@@ -1,0 +1,13 @@
+#custom-cava {
+  letter-spacing: 3px;
+  padding: 0 10px;
+  font-size: 14px;
+  color: @foreground;
+}
+
+#custom-cava-mic {
+  letter-spacing: 3px;
+  padding: 0 10px;
+  font-size: 14px;
+  color: @foreground;
+}
